@@ -42,12 +42,14 @@ function tagName(slug: string, version: string): string {
 }
 
 function policyName(source: string): string {
-  return (
-    source
-      .match(/^name:\s*(.+)$/m)?.[1]
-      ?.trim()
-      .replace(/^(['"])(.*)\1$/, '$2') ?? ''
-  );
+  const frontmatterEnd = source.indexOf('\n---', 3);
+  const match = /^name:\s*(.+)$/m.exec(source);
+
+  if (!match?.[1] || frontmatterEnd === -1 || match.index > frontmatterEnd) {
+    return '';
+  }
+
+  return match[1].trim().replace(/^(['"])(.*)\1$/, '$2');
 }
 
 function withoutReleaseFields(source: string): string {
