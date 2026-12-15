@@ -24,10 +24,10 @@ policy best matches their answers about AI use in contributions.
 3. Write the policy body under the `AI Contribution Policy` heading, followed
    by a short `Summary` list. The website adds an attribution line with the
    version's permalink when the policy is copied or downloaded.
-4. Commit the new file in `policies/versions/`. `npm run dev` and
-   `npm run policies:snapshot` write it for you. If you forget, autofix.ci adds
+4. Commit the new file in `policies/versions/`. `pnpm run dev` and
+   `pnpm run policies:snapshot` write it for you. If you forget, autofix.ci adds
    it to your pull request.
-5. Run `npm run lint` and, if you want to see it rendered, `npm run dev`.
+5. Run `pnpm run lint` and, if you want to see it rendered, `pnpm run dev`.
 
 ## Versions
 
@@ -46,7 +46,7 @@ permanently available at `https://ai-policy.dev/policies/<name>/<version>`.
 Once a version is on `main`, its snapshot never changes, so any further change
 to the policy, even a typo fix, needs a new version.
 
-Snapshots are written by `npm run dev` and `npm run policies:snapshot`. On pull
+Snapshots are written by `pnpm run dev` and `pnpm run policies:snapshot`. On pull
 requests, autofix.ci commits missing or outdated snapshots automatically.
 
 When a new version reaches `main`, a GitHub release tagged `<name>@<version>`
