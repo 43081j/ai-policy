@@ -23,16 +23,14 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Setup Node
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      - name: Setup pnpm and Node
+        uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
-          node-version: 26.x
-          cache: npm
-      - name: Install Dependencies
-        run: npm ci --ignore-scripts
+          cache: true
+          require-lockfile: true
       - name: Check policy version snapshots
-        run: npm run policies:check
+        run: pnpm run policies:check
       - name: Build
-        run: npm run build
+        run: pnpm run build
       - name: Lint
-        run: npm run lint
+        run: pnpm run lint
