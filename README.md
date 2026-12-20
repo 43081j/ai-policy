@@ -56,4 +56,6 @@ version to its release.
 
 ## License
 
-[MIT](./LICENSE)
+The policies in [`policies/`](./policies) are licensed under
+[CC BY-SA 4.0](./policies/LICENSE). The website and tooling are licensed under
+[MIT](./LICENSE).
