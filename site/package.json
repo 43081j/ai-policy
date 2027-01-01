@@ -18,10 +18,10 @@
     "nuxt": "^4.7.0"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.159",
-    "@takumi-rs/core": "^2.22.1",
-    "@unocss/nuxt": "^66.13.0",
-    "nuxt-og-image": "^7.2.0",
-    "unocss": "^66.13.0"
+    "@iconify-json/lucide": "^1.2.169",
+    "@takumi-rs/core": "^2.23.2",
+    "@unocss/nuxt": "^66.15.0",
+    "nuxt-og-image": "^7.4.1",
+    "unocss": "^66.15.0"
   }
 }
